@@ -3,10 +3,10 @@ Such a group is known as a **Party**.
 These groups often, but by no means always, end the current [Cycle](https://github.com/DuncanAdamson/Duncanverse/wiki/Cycles).
 
 Currently Known parties are:
-* The Glasgow University Archaeology Department (Cycle 2)
-* Dr. Zarkov's expeditionary force (Cycle 2)
-* The Horton Planet Police Department (Cycle 2)
-* The Fauxspear Detective Agency (Cycle 2, 3, and 4)
+* [The Glasgow University Archaeology Department](https://github.com/DuncanAdamson/Duncanverse/wiki/Glasgow-University-Archaeology-Department) ([Cycle 2](https://github.com/DuncanAdamson/Duncanverse/wiki/Cycle-2))
+* Dr. Zarkov's expeditionary force ([Cycle 2](https://github.com/DuncanAdamson/Duncanverse/wiki/Cycle-2))
+* The Horton Planet Police Department ([Cycle 2](https://github.com/DuncanAdamson/Duncanverse/wiki/Cycle-2))
+* The Fauxspear Detective Agency ([Cycle 2](https://github.com/DuncanAdamson/Duncanverse/wiki/Cycle-2), 3, and 4)
 * The Susiecorp Corporate Investigation Team and the Court of the Clockwork King (exoname) (Cycle 4)
 * John Q. Adam's expedition (Cycle 5)
 * "Big" Willie's underneath excavation party (Cycle 5)
