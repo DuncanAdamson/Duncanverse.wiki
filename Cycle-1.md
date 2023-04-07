@@ -9,3 +9,5 @@ Known Events:
 22 BD: Discovering that the Gods do not intend to take them with them, the Drachma begin a war with the gods in an attempt to breach their defences and escape with them.
 
 0  BD: The first Cycle ends.
+
+It is known that some number of Drachma, a version of BeeBot, and some number of artefacts (including the God Killer Guillotine) survived into Cycle 2.
