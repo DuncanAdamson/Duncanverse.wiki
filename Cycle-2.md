@@ -1,5 +1,5 @@
 The first cycle to include a [party](https://github.com/DuncanAdamson/Duncanverse/wiki/Parties). Three parties are known to have operated in this Cycle:
-* The Glasgow University Archaeology Department
+* [The Glasgow University Archaeology Department](https://github.com/DuncanAdamson/Duncanverse/wiki/Glasgow-University-Archaeology-Department)
 * Dr. Zarkov's expeditionary force to Palent 10
 * The Horton Planet Police Department
 * The Fauxspear Detective Agency
