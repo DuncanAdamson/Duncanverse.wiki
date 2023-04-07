@@ -5,8 +5,8 @@ The first cycle to include a [party](https://github.com/DuncanAdamson/Duncanvers
 
 Timeline of the Second Cycle:
 * Creation: Some number of Drachma, a version of BeeBot, and some number of artefacts (including the God Killer Guillotine) appear alongside the new universe.
+* ~20000BCE The star creatures arrive on earth, settling deep in the continent of Antarctica. Their civilization would devolve without access to advanced technology.
 * ~3000BCE The Vizier (later known as the accountant) is passed by Cecilia and kept in a state of half-death until she could recover the God Killer Guillotine. Suppiluliuma is banished from Earth by Cecillia and sent to the deserts of Horton.
-* ~2000BCE The star creatures arrive on earth, settling deep in the continent of Antarctica. Their civilization would devolve without access to advanced technology.
 * 1880 CE, Canadian French Dandy, Philipe Fauxspear, is turned in to a vampire by a Dracula. This is widely regarded within the vampire community as a mistake.
 * 1925 CE, The Glasgow University Archaeology Department, funded by "Big" Willie Boone, are set up with the goal of winning the Museum of the year award. They lose this award to Prince Ludwig III, resulting in the Burning of Munich.
 * 1930 CE, German rocket scientist Werner von Braun creates the first rocket capable of faster-than-light travel. This leads to the rapid colonisation of space. The first group to leave are the retinue of Prince Ludwig IV, brother of Prince Ludwig III, who colonize Sawada 1.
