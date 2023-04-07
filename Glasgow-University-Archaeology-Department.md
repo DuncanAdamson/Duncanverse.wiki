@@ -7,3 +7,11 @@ Their notable adventures included:
 * The discovery of the [Star Creatures](https://github.com/DuncanAdamson/Duncanverse/wiki/Star-Creatures) in Antarctica. This expedition, funded by "Big" Willie, also included Ludwig III and followed directly from Assyria. They were later betrayed by Ludwig III who stole the chariot.
 * The massacre of Australian Aboriginals to allow gold prospectors access to a promising gold field.
 * The burning of Munich, resulting in the full destruction of the city.
+
+Players:
+* Benas
+* Honi
+* Daniel
+* Villo
+* Polly
+* Kingsley
