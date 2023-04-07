@@ -6,7 +6,7 @@ Their notable adventures included:
 * The acquisition of the Golden Chariot of Assyria. This would later be stolen by Ludwig III after the events in Antarctica.
 * The discovery of the [Star Creatures](https://github.com/DuncanAdamson/Duncanverse/wiki/Star-Creatures) in Antarctica. This expedition, funded by "Big" Willie, also included Ludwig III and followed directly from Assyria. They were later betrayed by Ludwig III who stole the chariot.
 * The massacre of Australian Aboriginals to allow gold prospectors access to a promising gold field.
-* The burning of Munich, resulting in the full destruction of the city, and the death of [Ludwig III](https://github.com/DuncanAdamson/Duncanverse/wiki/Ludwig-III).
+* The burning of Munich, resulting in the full destruction of the city, and the death of [Ludwig III](https://github.com/DuncanAdamson/Duncanverse/wiki/Ludwig-III). It is believed this fire largely wiped out the Nazi Party, avoiding the holocaust but not the Second World War.
 
 Players:
 * Benas
