@@ -1,1 +1,5 @@
-Earth is the home planet of humanity during Cycles [2](https://github.com/DuncanAdamson/Duncanverse/wiki/cycle-2), [4](https://github.com/DuncanAdamson/Duncanverse/wiki/cycle-4) and [5](https://github.com/DuncanAdamson/Duncanverse/wiki/cycle-5).
+Earth is the home planet of humanity during Cycles [2](https://github.com/DuncanAdamson/Duncanverse/wiki/cycle-2), [4](https://github.com/DuncanAdamson/Duncanverse/wiki/cycle-4) and [5](https://github.com/DuncanAdamson/Duncanverse/wiki/cycle-5). While this planet largely mirrors Earth in the real world, there are some changes.
+
+In [Cycle 2](https://github.com/DuncanAdamson/Duncanverse/wiki/cycle-2), the planet is known to have been visited by extraterrestrial life by ~20,000 BCE (namely the [star creatures](https://github.com/DuncanAdamson/Duncanverse/wiki/star-creatures)). It is also known that during this cycle, [Planet 10](https://github.com/DuncanAdamson/Duncanverse/wiki/planet-10) acted as a mirror of Earth, orbiting the sun exactly opposite to Earth.
+
+In [Cycle 2](https://github.com/DuncanAdamson/Duncanverse/wiki/cycle-2) and [Cycle 4](https://github.com/DuncanAdamson/Duncanverse/wiki/cycle-4), the rocket scientist Werner von Braun developed faster than light travel in 1930, leading to the rapid colonisation of the galaxy.
