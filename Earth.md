@@ -1,0 +1,1 @@
+Earth is the home planet of humanity during Cycles [2](https://github.com/DuncanAdamson/Duncanverse/wiki/cycle-2), [4](https://github.com/DuncanAdamson/Duncanverse/wiki/cycle-4) and [5](https://github.com/DuncanAdamson/Duncanverse/wiki/cycle-5).
