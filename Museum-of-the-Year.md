@@ -1,0 +1,1 @@
+The Museum of the Year award was a prize awarded annually to the finest museum of the year. This prize began at the latest by 1870, and was still active by 1925. The only known winner is the University of Munich.
