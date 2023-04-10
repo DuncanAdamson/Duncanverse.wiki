@@ -1,0 +1,1 @@
+Space Jesus was a toast-based offshoot of Christianity, began in [Cycle 2](https://github.com/DuncanAdamson/Duncanverse/wiki/cycle-2) by a member of [The Horton Planet Police Department](https://github.com/DuncanAdamson/Duncanverse/wiki/the-horton-planet-police-department).
