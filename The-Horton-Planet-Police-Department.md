@@ -2,4 +2,4 @@ The Horton Planer Police Department were a [party](https://github.com/DuncanAdam
 
 They were often harassed by the criminal duo [Jessie and James](https://github.com/DuncanAdamson/Duncanverse/wiki/Jessie-and-James), a pair of incompetent, bear obsessed, thieves, hired by Johnathan, often operating under the name [Team Starship](https://github.com/DuncanAdamson/Duncanverse/wiki/jessie-and-james) It was a combination of the power of the amulet and the thieves that led to the introduction of [Goblins](https://github.com/DuncanAdamson/Duncanverse/wiki/goblins), and a [Centaur](https://github.com/DuncanAdamson/Duncanverse/wiki/centaur) into Cycle 2.
 
-[Best Horse](https://github.com/DuncanAdamson/Duncanverse/wiki/best-horst) (originally known as Good Horse), was first encountered by this party.
+[Best Horse](https://github.com/DuncanAdamson/Duncanverse/wiki/best-horse) (originally known as Good Horse), was first encountered by this party.
