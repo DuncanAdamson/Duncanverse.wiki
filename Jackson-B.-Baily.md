@@ -1,0 +1,1 @@
+Jackson B. Baily is a loathsome, gnome-like being. Somehow both very killable and immortal, Jackson B. Baily's have spread across the universe like a cancer.
